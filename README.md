@@ -1,5 +1,11 @@
 # Bharat_Herald's_Survival_Post-COVID_Digital-Era
+
 Analyzed multi-year operational and financial data of a legacy newspaper to quantify print decline, ad revenue shifts, and digital pilot performance. Built KPI-driven Power BI dashboards to identify city-level gaps and propose a phased, data-backed digital transformation roadmap. 
+
+----------
+## 📷 Dashboard Preview
+*Interactive Dashboard :* https://app.powerbi.com/view?r=eyJrIjoiMzRmNTFhMWYtYTgzZi00YjE5LWE2ZTctNzM5MTEwYzdjMzM1IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9
+
 ---
 # 📰 Bharat Herald’s Survival in a Post-COVID Digital Era
 Strategic Business & Digital Transformation Analysis (2019–2024)
